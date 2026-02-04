@@ -1,0 +1,13 @@
+ÂÀÇ 2107 2003 84 0
+ÂÀÇ 2114 2007 91 0
+Toyota Avensis 2006 112 1
+Yetsann Ginimo 2025 316 1
+Toyota Corolla 2003 98 0
+Backwood Gors 2019 180 0
+Nissan Skyline 2005 132 1
+Nissan Wingr 2001 97 0
+ÃÀÇ 130 1996 84 0
+ZetCar Reeb 2023 214 1
+Geely Emgrand 2013 93 0
+Lada Granta 2013 96 0
+
